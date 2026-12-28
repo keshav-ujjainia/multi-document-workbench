@@ -1,0 +1,27 @@
+@'
+# Environment variables
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies
+**/node_modules/
+
+# Build output
+**/dist/
+**/build/
+
+# Database
+server/data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+'@ | Out-File -FilePath "$PWD\.gitignore" -Encoding utf8

@@ -1,0 +1,4 @@
+Company: XYZ Technologies
+Revenue: 75 lakh
+Address: Noida
+Licence Number: LIC-101

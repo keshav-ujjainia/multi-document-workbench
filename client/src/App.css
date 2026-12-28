@@ -1,0 +1,252 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #172033;
+  background: #f4f6fa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app-container {
+  min-height: 100vh;
+  padding: 0 0 60px;
+}
+
+.header {
+  background: #111c35;
+  color: white;
+  padding: 34px max(calc((100% - 1120px) / 2), 24px);
+}
+
+.header h1 {
+  margin: 0;
+  font-family: 'Manrope', sans-serif;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+.header p {
+  margin: 8px 0 0;
+  color: #aab6ce;
+  font-size: 14px;
+}
+
+.main-content {
+  max-width: 1120px;
+  margin: 32px auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #e6eaf1;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 4px 16px rgba(24, 39, 75, 0.035);
+}
+
+.panel h2 {
+  margin: 0 0 8px;
+  font-family: 'Manrope', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: #172033;
+}
+
+.panel > p {
+  color: #778197;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.panel input[type="file"] {
+  display: block;
+  width: 100%;
+  margin-top: 20px;
+  padding: 22px;
+  border: 1.5px dashed #b8c5dc;
+  border-radius: 10px;
+  background: #f8faff;
+  color: #53617a;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.panel input[type="file"]:hover {
+  border-color: #4569d4;
+  background: #f3f6ff;
+}
+
+.file-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+  padding: 12px 14px;
+  background: #f7f8fc;
+  border: 1px solid #edf0f5;
+  border-radius: 9px;
+  font-size: 13px;
+  color: #34415a;
+}
+
+.file-item span {
+  overflow-wrap: anywhere;
+}
+
+.file-item button {
+  border: none;
+  background: transparent;
+  color: #d34b56;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.file-item button:hover {
+  color: #a51e2b;
+}
+
+.panel textarea {
+  width: 100%;
+  min-height: 145px;
+  resize: vertical;
+  margin: 16px 0;
+  padding: 15px;
+  border: 1px solid #dfe4ed;
+  border-radius: 9px;
+  outline: none;
+  background: #fbfcfe;
+  color: #26334a;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.panel textarea:focus {
+  border-color: #5575df;
+  box-shadow: 0 0 0 3px rgba(85, 117, 223, 0.1);
+}
+
+.panel textarea::placeholder {
+  color: #a0a9ba;
+}
+
+.primary-button,
+.result-item + button,
+.panel > button:not(.file-item button) {
+  border: none;
+  border-radius: 8px;
+  padding: 12px 19px;
+  background: #365bd6;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.primary-button:hover:not(:disabled),
+.result-item + button:hover {
+  background: #2748b5;
+  transform: translateY(-1px);
+}
+
+.primary-button:disabled {
+  cursor: not-allowed;
+  background: #aab7dd;
+}
+
+.error {
+  margin-top: 12px;
+  color: #d13c4a;
+  font-size: 13px;
+}
+
+.main-content > .panel:last-child {
+  grid-column: 1 / -1;
+}
+
+.result-item {
+  margin-top: 16px;
+  padding: 18px;
+  background: #f8faff;
+  border: 1px solid #e8edf6;
+  border-radius: 10px;
+}
+
+.result-item h3 {
+  margin: 0 0 8px;
+  color: #25334c;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.result-item p {
+  color: #778197;
+  font-size: 12px;
+}
+
+.result-item pre {
+  max-height: 250px;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 14px;
+  background: #ffffff;
+  border: 1px solid #edf0f5;
+  border-radius: 7px;
+  color: #46536a;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+  .header {
+    padding: 28px 20px;
+  }
+
+  .header h1 {
+    font-size: 22px;
+  }
+
+  .main-content {
+    grid-template-columns: 1fr;
+    margin-top: 20px;
+    padding: 0 15px;
+  }
+
+  .main-content > .panel:last-child {
+    grid-column: auto;
+  }
+
+  .panel {
+    padding: 20px;
+  }
+}

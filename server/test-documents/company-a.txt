@@ -1,0 +1,4 @@
+Company: ABC Technologies
+Revenue: 50 lakh
+Address: New Delhi
+Licence Number: LIC-101
